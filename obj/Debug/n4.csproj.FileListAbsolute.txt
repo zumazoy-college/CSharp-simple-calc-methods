@@ -1,0 +1,7 @@
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\bin\Debug\n4.exe.config
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\bin\Debug\n4.exe
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\bin\Debug\n4.pdb
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\obj\Debug\n4.csproj.AssemblyReference.cache
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\obj\Debug\n4.csproj.CoreCompileInputs.cache
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\obj\Debug\n4.exe
+A:\Programs\2 Microsoft Visual Studio\Projects\n4\obj\Debug\n4.pdb
